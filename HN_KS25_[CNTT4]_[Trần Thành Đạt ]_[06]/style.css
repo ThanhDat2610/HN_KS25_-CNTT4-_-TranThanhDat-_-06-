@@ -1,0 +1,181 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  line-height: 50px;
+}
+body {
+  background-color: #eef2f3;
+}
+
+nav {
+  background-color: #2e8b57;
+  color: white;
+  width: 100%;
+  height: 150px;
+  padding: 20px;
+  font-size: larger;
+  position: fixed;
+  z-index: 1000;
+  text-align: center;
+}
+header a {
+  text-decoration: none;
+  padding-left: 30px;
+  color: white;
+  font-size: 25px;
+}
+header a:hover {
+  text-decoration: underline;
+}
+#body {
+  padding-top: 150px;
+}
+#banner {
+  text-align: center;
+  position: relative;
+}
+#banner img {
+  width: 100%;
+  height: 338px;
+}
+#title {
+  font-size: 20px;
+  color: white;
+  background-color: black;
+  opacity: 0.6;
+  padding: 30px;
+  width: 60%;
+  height: 170px;
+  position: absolute;
+  top: 115px;
+  left: 380px;
+  transition: all 0.5s ease;
+}
+#title:hover {
+  transform: scale(1.2);
+}
+#intro {
+  background-color: white;
+  /* margin: 500px 200px; */
+  width: 60%;
+  height: 170px;
+  margin: auto;
+  font-size: larger;
+  padding: 40px 20px;
+  margin-bottom: 40px;
+}
+#intro h2 {
+  color: #2e8b57;
+}
+#feature {
+  width: 60%;
+  margin: auto;
+  text-align: center;
+  background-color: white;
+  padding: 40px 20px;
+  margin-bottom: 40px;
+}
+#feature h2 {
+  text-align: left;
+  color: #2e8b57;
+  font-size: xx-large;
+}
+#feature div {
+  display: inline-block;
+  margin: 20px;
+  background-color: #fafafa;
+  border: 1px solid rgb(68, 66, 66);
+  transition: all 0.5s ease;
+  font-size: larger;
+  position: relative;
+}
+#feature img {
+  width: 275px;
+  height: 183px;
+}
+#feature div:hover {
+  transform: scale(1.1);
+}
+.mark {
+  position: absolute;
+  z-index: 800;
+  background-color: #ffa500;
+  color: white;
+  height: 40px;
+  padding: 0;
+  left: 6px;
+  top: 3px;
+}
+#price {
+  width: 60%;
+  margin: auto;
+  background-color: white;
+  padding: 40px 20px;
+  margin-bottom: 40px;
+}
+#price h2 {
+  color: #2e8b57;
+  font-size: xx-large;
+}
+
+table {
+  width: 90%;
+  border-collapse: collapse;
+  margin: auto;
+  font-size: x-large;
+}
+
+th,
+td {
+  border: 1px solid #333;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background-color: #dff0ea;
+}
+#book-tour {
+  width: 60%;
+  margin: auto;
+  text-align: center;
+  background-color: white;
+  padding: 40px 20px;
+  margin-bottom: 40px;
+  font-size: xx-large;
+}
+#book-tour h2 {
+  color: #2e8b57;
+  font-size: xx-large;
+  text-align: left;
+}
+input {
+  width: 90%;
+  padding: 8px;
+  margin-bottom: 10px;
+}
+
+button {
+  width: 90%;
+  padding: 10px;
+  background-color: #2e8b57;
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 5px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background-color: #246b45;
+  transform: translateY(-2px);
+}
+footer {
+  background-color: #2e8b57;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
